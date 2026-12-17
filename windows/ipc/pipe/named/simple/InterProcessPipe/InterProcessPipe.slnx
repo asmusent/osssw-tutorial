@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="InterProcessPipe.vcxproj" Id="57e4893a-6bb9-40ef-8e89-e3539cfae664" />
+  <Project Path="PipeClient/PipeClient.vcxproj" Id="1e098e7f-dec9-4051-a79f-c0686f1868a4" />
+  <Project Path="PipeServer/PipeServer.vcxproj" Id="f629d039-fc25-4974-9bb6-1a9ee63ecf53" />
+</Solution>

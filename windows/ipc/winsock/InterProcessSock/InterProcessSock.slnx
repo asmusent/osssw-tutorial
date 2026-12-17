@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="InterProcessSock.vcxproj" Id="745306d5-1dcc-4358-b061-2d84ec0cda0b" />
+  <Project Path="WSockMsgClient/WSockMsgClient.vcxproj" Id="743c1d0e-f8b5-4521-9b7f-fee693f08117" />
+  <Project Path="WSockMsgServer/WSockMsgServer.vcxproj" Id="68bf7748-37fd-4262-b16e-5be2100c7113" />
+</Solution>

@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="InterProcessMMF.vcxproj" Id="6e2a505f-4bbe-4873-945a-3d9a030b69bd" />
+  <Project Path="MMFClient/MMFClient.vcxproj" Id="c5384914-3333-4112-b640-60172f658050" />
+  <Project Path="MMFServer/MMFServer.vcxproj" Id="5ee6ecaa-2a3d-46a4-80dc-b21bcf5c8841" />
+</Solution>

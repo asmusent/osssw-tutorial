@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="NtCreateFileStaticLink.vcxproj" Id="a8b90c27-4ec1-4320-a5ad-9dfd8723c5df" />
+</Solution>

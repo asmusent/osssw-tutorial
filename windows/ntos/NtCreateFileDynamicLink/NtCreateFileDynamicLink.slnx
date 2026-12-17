@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="NtCreateFileDynamicLink.vcxproj" Id="03646bec-2374-4cf4-96ae-b8a603c6879c" />
+</Solution>
