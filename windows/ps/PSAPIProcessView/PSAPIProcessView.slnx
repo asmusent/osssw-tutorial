@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="PSAPIProcessView.vcxproj" Id="6200aafa-dc8a-49cc-ba08-64ea04872e32" />
+</Solution>
