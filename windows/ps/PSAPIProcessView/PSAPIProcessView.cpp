@@ -8,7 +8,7 @@
 #ifndef PAGE_SIZE
 #define PAGE_SIZE	(4096)
 #endif //#ifndef PAGE_SIZE
-
+//TODO Додати маніфест UAC
 static BOOL SetCurrentProcessPrivilege(_In_ LPCTSTR privilege)
 {
 	HANDLE					token = NULL;
@@ -26,8 +26,9 @@ static BOOL SetCurrentProcessPrivilege(_In_ LPCTSTR privilege)
 	tokenPrivileges.PrivilegeCount = 1;
 	BOOL result = AdjustTokenPrivileges(token, FALSE, &tokenPrivileges, 0,
 		(TOKEN_PRIVILEGES*) NULL, 0);
+	DWORD errorCode = GetLastError();
 	CloseHandle(token);
-	return result;
+	return result && (ERROR_SUCCESS == errorCode);
 }
 
 static VOID ShowProcessesInformation(DWORD PID)
