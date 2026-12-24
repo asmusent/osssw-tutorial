@@ -40,7 +40,7 @@ static VOID ShowProcessesInformation(DWORD PID)
 		wcscpy_s(processName, _countof(processName), L"[System Process]");
 	else
 	{
-		HANDLE process = OpenProcess(PROCESS_QUERY_INFORMATION, FALSE, PID);
+		HANDLE process = OpenProcess(PROCESS_QUERY_LIMITED_INFORMATION, FALSE, PID);
 		if ( process )
 		{
 			GetProcessImageFileName(process, processName, _countof(processName));
