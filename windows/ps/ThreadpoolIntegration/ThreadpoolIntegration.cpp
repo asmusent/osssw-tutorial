@@ -77,11 +77,16 @@ int wmain(int argc, wchar_t** argv, wchar_t** env)
 		i++;
 	}
 */
-	DWORD result = WaitForMultipleObjects(_countof(threadsPool), threadsPool, TRUE, 10000);
+	DWORD result = WaitForMultipleObjects(_countof(threadsPool), threadsPool, TRUE, INFINITE);
 	if( (WAIT_FAILED == result) || (WAIT_TIMEOUT == result))
 		wprintf_s(L"WaitForMultipleObjects failed. Errorcode = %d\n", GetLastError());
 	else
 		wprintf_s(L"Integral = %0.6f\n", gIntegral);
+
+	for ( int i = 0; i < _countof(threadsPool); i++ )
+	{
+		CloseHandle(threadsPool[i]);
+	}
 
 	system("pause");
 	return 0;
