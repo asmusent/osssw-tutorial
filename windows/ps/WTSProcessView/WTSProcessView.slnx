@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="WTSProcessView.vcxproj" Id="0b88a5b3-351c-48df-bd72-1681a2ea9c46" />
+</Solution>
